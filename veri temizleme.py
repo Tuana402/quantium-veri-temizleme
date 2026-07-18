@@ -1,6 +1,6 @@
 import pandas as pd
 import numpy  as np
-df=pd.read_csv(r"C:\Users\HP VICTUS\Desktop\quantiom iş simülasyonu\QVI_purchase_behaviour.csv")
+df=pd.read_csv("QVI_purchase_behaviour.csv")
 df.columns=[col.strip() for col in df.columns]
 df["LYLTY_CARD_NBR"]=df["LYLTY_CARD_NBR"].astype(str).str.strip()
 gecersizler=["nan","N/A","None"," "," null","Null"]
